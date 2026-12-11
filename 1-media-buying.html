@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة إعلانات (ميديا باينج) | أحمد المصري</title>
+<meta name="description" content="إدارة حملات ميتا وجوجل وتيك توك: استهداف، كرياتيف، بيكسل وCAPI، وتقرير أسبوعي بالقرار. باقات من ٢٥٠٠ جنيه شهريًا، وميزانية الإعلان منفصلة بتدفعها للمنصة.">
+<meta property="og:title" content="إدارة إعلانات (ميديا باينج) | أحمد المصري">
+<meta property="og:description" content="باقات إدارة إعلانات من ٢٥٠٠ جنيه شهريًا: منصة واحدة وحملة واحدة و٣ كرياتيف وتتبع كامل وتقرير أسبوعي. ميزانية الإعلان منفصلة.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .scope { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-bottom: 24px; }
+  .scope .card ul { list-style: none; padding: 0; margin: 14px 0 0; }
+  .scope .card li {
+    color: var(--muted);
+    font-size: 15px;
+    padding-inline-start: 20px;
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .scope .included li::before {
+    content: "✓";
+    position: absolute;
+    inset-inline-start: 0;
+    color: var(--accent-2);
+    font-weight: 800;
+  }
+  .scope .excluded li::before {
+    content: "—";
+    position: absolute;
+    inset-inline-start: 0;
+    color: var(--accent);
+    font-weight: 800;
+  }
+  .rates { display: grid; gap: 12px; margin: 0 0 26px; }
+  .rate {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 20px;
+    flex-wrap: wrap;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 22px;
+  }
+  .rate .label { font-size: 13.5px; color: var(--muted); }
+  .rate .label b { display: block; color: var(--text); font-size: 17px; font-weight: 800; margin-bottom: 2px; }
+  .rate .value { font-size: 19px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .src-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; }
+  .src-list li { font-size: 13.5px; color: var(--muted); }
+  .src-list a { font-weight: 700; }
+  .faq { display: grid; gap: 12px; }
+  .faq details {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+  }
+  .faq summary { cursor: pointer; font-weight: 800; font-size: 16.5px; }
+  .faq details[open] summary { color: var(--accent); }
+  .faq p { margin: 10px 0 0; color: var(--muted); font-size: 15.5px; }
+  @media (min-width: 861px) {
+    #how .steps { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 860px) {
+    .scope { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="logo">أحمد المصري<span class="dot">.</span></div>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">خدمات الفيديو</a>
+      <a href="thumbnails.html">الثمبنيلز</a>
+      <a href="#pricing">الباقات</a>
+      <a href="#how">طريقة الشغل</a>
+      <a class="btn btn-small" href="https://wa.me/201555695569" target="_blank" rel="noopener">كلمنا</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">إدارة إعلانات مدفوعة</p>
+      <h1>الميزانية لوحدها مش خطة.<br>بنحوّلها لأرقام تتقاس.</h1>
+      <p class="lead">
+        بنخطط الحملة، نبنيها على ميتا أو جوجل أو تيك توك، ونقرأ أرقامها كل أسبوع ونقولك القرار:
+        إيه يتوقف وإيه يتضاعف. الأتعاب اللي بتدفعها ليّ حاجة، وميزانية الإعلان حاجة تانية
+        بتدفعها للمنصة من حسابك.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/201555695569" target="_blank" rel="noopener">اطلب خطة على واتساب</a>
+        <a class="btn btn-ghost" href="#pricing">شوف الباقات</a>
+      </div>
+      <ul class="chips">
+        <li>ميتا وجوجل وتيك توك</li>
+        <li>بيكسل وCAPI</li>
+        <li>تقرير أسبوعي بالقرار</li>
+        <li>الأتعاب غير ميزانية الإعلان</li>
+        <li>من ٢٥٠٠ جنيه في الشهر</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="included" class="section">
+    <div class="wrap">
+      <h2>إيه اللي بيشمله الشغل</h2>
+      <p class="section-sub">أربع حاجات بنعملها في كل شهر، وكل واحدة ليها مخرج بتشوفه.</p>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>بناء الحساب والاستهداف</h3>
+          <p>هيكل الحملة، والجمهور، والمكان والوقت، والميزانية اليومية. من غير ما نفتح عشر حملات متكررة على نفس الجمهور.</p>
+        </article>
+        <article class="card">
+          <h3>الكرياتيف</h3>
+          <p>بنكتب الفكرة والزاوية والهوك، ونجهّز الكرياتيف بعدد الباقة: ٣ في باقة البداية و٦ في باقة النمو. الكرياتيف هو اللي بيحدد السعر أكتر من الاستهداف.</p>
+        </article>
+        <article class="card">
+          <h3>التتبع</h3>
+          <p>بيكسل وConversions API على الحساب، ونتأكد إن الأحداث بتتسجل فعلًا قبل أول جنيه صرف. حملة من غير تتبع سليم بتبقى صرف من غير قراءة.</p>
+        </article>
+        <article class="card">
+          <h3>القراءة والقرار</h3>
+          <p>كل أسبوع: الصرف، وتكلفة النتيجة، وإيه اللي بيتوقف وإيه اللي بيتضاعف. التقرير مكتوب بالأرقام والقرار الجاي، مش سكرين شوت من مدير الإعلانات.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="not-included" class="section section-alt">
+    <div class="wrap">
+      <h2>إيه اللي مش شمله</h2>
+      <p class="section-sub">الجزء ده مكتوب صريح عشان مفيش مفاجآت في أول فاتورة.</p>
+
+      <div class="scope">
+        <article class="card included">
+          <h3>اللي بتدفعه ليّ</h3>
+          <ul>
+            <li>أتعاب الإدارة الشهرية حسب الباقة</li>
+            <li>بناء الحملات ومتابعتها يوم بأول</li>
+            <li>الكرياتيف المذكور في الباقة</li>
+            <li>إعداد التتبع والتقرير الأسبوعي</li>
+          </ul>
+        </article>
+        <article class="card excluded">
+          <h3>اللي بتدفعه لوحده</h3>
+          <ul>
+            <li>ميزانية الإعلان نفسها: بتدفعها للمنصة من حسابك الإعلاني بكارتك</li>
+            <li>أي منصة أو حملة زيادة عن الباقة</li>
+            <li>إنتاج فيديو جديد أو تصوير: ده على <a href="services.html">صفحة إنتاج الفيديو</a></li>
+            <li>ضريبة القيمة المضافة ١٤% على فاتورة الإعلانات لو الحساب من غير TRN وUIN</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="note">
+        <p>الفرق بين الاتنين هو أغلى غلطة في السوق: حد يسمع «الإدارة بـ٢٥٠٠ جنيه» ويفتكر إن الإعلانات جواها. الأتعاب بتتغطي الشغل، والميزانية هي الفلوس اللي بتتصرف على المنصة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="wrap">
+      <h2>الباقات</h2>
+      <p class="section-sub">بالجنيه المصري، شهريًا. الأتعاب بس، وميزانية الإعلان منفصلة في التلاتة.</p>
+
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>باقة بداية</h3>
+          <p class="price">٢٥٠٠ <span>جنيه / شهر</span></p>
+          <p class="price-sub">منصة واحدة: ميتا أو جوجل أو تيك توك</p>
+          <ul class="price-list">
+            <li>حملة واحدة</li>
+            <li>٣ كرياتيف</li>
+            <li>تتبع كامل: بيكسل وCAPI</li>
+            <li>تقرير أسبوعي</li>
+            <li>ميزانية إعلان مقترحة: من ٤٠٠٠ جنيه</li>
+          </ul>
+        </article>
+
+        <article class="price-card price-featured">
+          <p class="badge">الأكثر طلبًا</p>
+          <h3>باقة نمو</h3>
+          <p class="price">٤٥٠٠ <span>جنيه / شهر</span></p>
+          <p class="price-sub">منصتين</p>
+          <ul class="price-list">
+            <li>حملتين</li>
+            <li>٦ كرياتيف</li>
+            <li>تحسين أسبوعي على الأرقام</li>
+            <li>تقرير أسبوعي</li>
+            <li>تتبع كامل على المنصتين</li>
+          </ul>
+        </article>
+
+        <article class="price-card">
+          <h3>إدارة كاملة</h3>
+          <p class="price">٨٠٠٠ <span>جنيه / شهر</span></p>
+          <p class="price-sub">تلات منصات</p>
+          <ul class="price-list">
+            <li>حملات متعددة على التلات منصات</li>
+            <li>توزيع الميزانية بين المنصات</li>
+            <li>تقرير أسبوعي</li>
+            <li>مكالمة شهرية لمراجعة الخطة</li>
+            <li>تتبع كامل على التلات منصات</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="price-note">
+        ميزانية الإعلان مش جوه الأتعاب: في باقة البداية المقترح من ٤٠٠٠ جنيه، وفي باقة النمو والإدارة الكاملة بتتفق
+        حسب عدد المنصات والهدف. مش عارف تختار إيه؟ <a href="https://wa.me/201555695569" target="_blank" rel="noopener">كلّمنا على واتساب</a>.
+      </p>
+    </div>
+  </section>
+
+  <section id="market" class="section section-alt">
+    <div class="wrap">
+      <h2>أرقام السوق المصري</h2>
+      <p class="section-sub">عشان تعرف إيه اللي ميزانيتك بتشتريه. دي نطاقات تخطيط من مصادر مصرية منشورة، مش قايمة أسعار مضمونة.</p>
+
+      <div class="rates">
+        <div class="rate">
+          <div class="label"><b>ميتا — الألف ظهور (CPM)</b>أرخص سوق في المنطقة، والفرق بين حساب وحساب بيوصل لتلات أضعاف</div>
+          <div class="value">من ٤٠ لـ٩٠ جنيه</div>
+        </div>
+        <div class="rate">
+          <div class="label"><b>ميتا — النقرة (CPC)</b>على نفس الحملات</div>
+          <div class="value">من ٢ لـ٨ جنيه</div>
+        </div>
+        <div class="rate">
+          <div class="label"><b>جوجل بحث — النقرة (CPC)</b>السعر بيتحدد على الكلمة نفسها، من ٣ لـ٦٠٠ جنيه حسب القطاع</div>
+          <div class="value">من ٣ لـ١٨ جنيه</div>
+        </div>
+        <div class="rate">
+          <div class="label"><b>يوتيوب — الألف ظهور (CPM)</b>أغلى من ميتا وتيك توك، وأقرب لجمهور بيشوف فيديو كامل</div>
+          <div class="value">من ١٠٠ لـ٢٥٠ جنيه</div>
+        </div>
+        <div class="rate">
+          <div class="label"><b>تيك توك — الألف ظهور (CPM)</b>أرخص من ميتا في المشاهدة</div>
+          <div class="value">من ٢٨ لـ٦٥ جنيه</div>
+        </div>
+      </div>
+
+      <h3 style="font-size:19px;margin:0 0 10px;font-weight:800">المصادر</h3>
+      <ul class="src-list">
+        <li><a href="https://arabybot.com/guides/facebook-ads-benchmarks-egypt" target="_blank" rel="noopener">عربي بوت</a> — 16 نوفمبر 2026 · ١٠٢ حملة بالجنيه: وسيط CPM ٥٦ جنيه (من ٣٩ لـ٨٩)</li>
+        <li><a href="https://neumarketing.net/ar/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d9%8a%d8%b3-%d8%a8%d9%88%d9%83-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1/" target="_blank" rel="noopener">NEU Marketing</a> — 15 نوفمبر 2026 · حساب مصري أنفق ٢٧٦٬٥٦١ جنيه: CPM ٧٤٫٧ جنيه ونقرة ٧٫٩ جنيه</li>
+        <li><a href="https://www.dotsadv.com/en/blog/ad-costs-egypt-saudi-2026" target="_blank" rel="noopener">DOTS Growth</a> — 28 أكتوبر 2026 · ميتا CPM من ١٥ لـ٥٥ جنيه، ونقرة جوجل بحث من ٣ لـ١٨ جنيه</li>
+        <li><a href="https://23hublab.com/paid-media-cost-comparison-egypt-vs-uae-vs-saudi-arabia/" target="_blank" rel="noopener">23HubLab</a> — 12 مارس 2026 · يوتيوب من ٢ لـ٤٫٥ دولار للألف ظهور، ورمضان بيرفع السعر ٤٠ لـ٧٠%</li>
+        <li><a href="https://cutlark.com/tools/youtube-cpm-by-country" target="_blank" rel="noopener">Cutlark</a> — تحديث سبتمبر 2026 · يوتيوب مصر من ٠٫٤ لـ٣ دولار للألف ظهور</li>
+        <li><a href="https://www.medianerd.org/compare/tiktok-ads-vs-instagram-reels-egypt" target="_blank" rel="noopener">Media Nerd</a> — 2026 · تيك توك CPM من ٢٨ لـ٦٥ جنيه، وإنستجرام ريلز من ٥٥ لـ١٣٥</li>
+        <li><a href="https://www.onekindagency.com/blog/google-ads-egypt" target="_blank" rel="noopener">OneKind Agency</a> — أسعار Google Keyword Planner لمصر: من ٦٫٢٦ لـ٦١٣٫٥٠ جنيه للنقرة حسب الكلمة</li>
+      </ul>
+
+      <div class="note">
+        <p>الأرقام دي تقديرية وبتتغير. سعرك بيتحدد في مزادك إنت، بالجمهور والعرض والكرياتيف والموسم: رمضان بيرفع سعر ميتا في مصر ٤٠ لـ٧٠%، والوايت فرايداي ١٥ لـ٣٠%. التحويلات على ٥٤٫٢٩ جنيه للدولار في ١١ ديسمبر ٢٠٢٦.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <div class="wrap">
+      <h2>بنشتغل إزاي</h2>
+      <p class="section-sub">من أول اجتماع لحد أول تقرير في إيدك.</p>
+      <ol class="steps">
+        <li>
+          <span class="num">١</span>
+          <h3>اجتماع نص ساعة</h3>
+          <p>الهدف، والعرض، والجمهور، والميزانية اللي مرتاح تدفعها في الشهر. بنحدد مع بعض أنهي منصة تبدأ بيها.</p>
+        </li>
+        <li>
+          <span class="num">٢</span>
+          <h3>التتبع قبل الصرف</h3>
+          <p>بنظبط الحساب الإعلاني والبيكسل والـCAPI، ونتأكد إن الحدث اللي بيهمك بيتسجل فعلًا قبل ما نفتح حملة بجنيه واحد.</p>
+        </li>
+        <li>
+          <span class="num">٣</span>
+          <h3>أول حملة</h3>
+          <p>الكرياتيف والاستهداف، وتشغيل بعد موافقتك على النص والصورة. الميزانية اليومية والمدة بتتفق قبل التشغيل.</p>
+        </li>
+        <li>
+          <span class="num">٤</span>
+          <h3>أول تقرير بعد أسبوع</h3>
+          <p>الصرف، وتكلفة النتيجة، وأنهي كرياتيف شغال، والقرار الجاي. ومن هنا الإيقاع أسبوعي.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="section section-alt">
+    <div class="wrap">
+      <h2>أسئلة شائعة</h2>
+      <p class="section-sub">أقصر إجابات على أكتر حاجة بتتسأل قبل أول شهر.</p>
+
+      <div class="faq">
+        <details>
+          <summary>ميزانية الإعلان جوه الأتعاب؟</summary>
+          <p>لأ. الأتعاب هي مقابل الإدارة، وميزانية الإعلان بتدفعها للمنصة من حسابك الإعلاني بكارتك. إحنا بنقولك الميزانية المقترحة، وإنت اللي بتحدد الرقم.</p>
+        </details>
+        <details>
+          <summary>الحساب الإعلاني والبيكسل باسم مين؟</summary>
+          <p>باسمك. إنت اللي مالك الحساب، وأنا بشتغل عليه بصلاحية إدارة. البيانات والتتبع بيفضلوا معاك.</p>
+        </details>
+        <details>
+          <summary>بتشتغلوا على أنهي منصات؟</summary>
+          <p>ميتا (فيسبوك وانستجرام)، وجوجل (بحث ويوتيوب)، وتيك توك. باقة البداية منصة واحدة، وباقة النمو منصتين، والإدارة الكاملة تلاتة.</p>
+        </details>
+        <details>
+          <summary>الكرياتيف بتعملوه ولا جاهز من عندي؟</summary>
+          <p>بنكتب الفكرة والزاوية والهوك ونجهّز الكرياتيف بعدد الباقة. لو عندك صور أو فيديو للمنتج، بنشتغل عليهم، وده بيوفر وقت وبيطلع نتيجة أدق.</p>
+        </details>
+        <details>
+          <summary>أشوف نتيجة إمتى؟</summary>
+          <p>أول تقرير بعد أسبوع من التشغيل. الحكم على قناة إعلانية محتاج من ٣٠ لـ٥٠ نتيجة قبل ما تتخذ قرار نهائي، فالشهر الأول بيتقاس على تكلفة النتيجة مش على الأرباح.</p>
+        </details>
+        <details>
+          <summary>في ضريبة على الفواتير؟</summary>
+          <p>جوجل وتيك توك بيضيفوا ١٤% ضريبة قيمة مضافة على فاتورة الإعلانات في مصر إلا لو قدمت TRN وUIN صالحين. احسبها في ميزانيتك.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="wrap contact-inner">
+      <h2>عندك ميزانية وعايز تشوف أرقام؟</h2>
+      <p class="lead">ابعتلي المنتج أو الخدمة والهدف والميزانية الشهرية، وهرد عليك بخطة قصيرة وسعر واضح.</p>
+      <a class="btn btn-big" href="https://wa.me/201555695569" target="_blank" rel="noopener">واتساب: <bdi dir="ltr">0155 569 5569</bdi></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>أحمد المصري — إدارة إعلانات (ميديا باينج) · <a href="index.html">إنتاج الفيديو</a> · <a href="thumbnails.html">الثمبنيلز</a></p>
+    <p class="muted">© ٢٠٢٦</p>
+  </div>
+</footer>
+
+</body>
+</html>
