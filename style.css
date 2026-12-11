@@ -52,7 +52,7 @@ a:hover { text-decoration: underline; }
 }
 .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: -0.2px; }
 .logo img { height: 46px; width: auto; display: block; }
-.foot-logo { height: 24px; width: auto; vertical-align: -6px; }
+.foot-logo { height: 30px; width: auto; vertical-align: -9px; }
 .logo .dot { color: var(--accent); }
 .nav { display: flex; align-items: center; gap: 22px; }
 .nav a { color: var(--muted); font-size: 15px; font-weight: 600; }
