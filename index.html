@@ -21,6 +21,17 @@
   @media (max-width: 860px) {
     .hero-inner { grid-template-columns: 1fr; gap: 26px; }
   }
+  .design-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .design-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .design-banner { background: #0e1016; border-bottom: 1px solid var(--line); }
+  .design-banner img { display: block; width: 100%; height: auto; }
+  .design-body { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; }
+  .design-avatar { width: 64px; height: 64px; border-radius: 50%; border: 1px solid var(--line); flex: none; }
+  .design-body h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; }
+  .design-body p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  @media (max-width: 860px) {
+    .design-grid { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
@@ -131,7 +142,7 @@
             <li>من ٣٠٠ جنيه للتصميم</li>
           </ul>
           <p class="card-links">
-            <a href="https://wa.me/201555695569" target="_blank" rel="noopener">اطلب تصميم</a>
+            <a href="#design">شوف نماذج الشغل</a> · <a href="https://wa.me/201555695569" target="_blank" rel="noopener">اطلب تصميم</a>
           </p>
         </article>
 
@@ -358,6 +369,62 @@
           </div>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <section id="design" class="section">
+    <div class="wrap">
+      <h2>نماذج جرافيك ديزاين</h2>
+      <p class="section-sub">تلات مفاهيم هوية بصرية كاملة لقناة «فكرة»: بروفايل وبانر يوتيوب لكل مفهوم — البانر <bdi dir="ltr">٢٠٤٨×١١٥٢</bdi> والبروفايل <bdi dir="ltr">١٠٢٤×١٠٢٤</bdi>.</p>
+
+      <div class="design-grid">
+        <article class="design-card">
+          <div class="design-banner"><img src="design-lightbulb-banner.svg" alt="بانر يوتيوب لقناة فكرة — مفهوم اللمبة" width="1200" height="675"></div>
+          <div class="design-body">
+            <img class="design-avatar" src="design-lightbulb-profile.svg" alt="بروفايل قناة فكرة — مفهوم اللمبة" width="640" height="640">
+            <div>
+              <h3>مفهوم اللمبة</h3>
+              <p>٣D كرتوني بلمبة شخصية مبتسمة على خلفية بنفسجي وذهبي. مناسب لقناة محتوى معلوماتي خفيف.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card">
+          <div class="design-banner"><img src="design-comic-banner.svg" alt="بانر يوتيوب لقناة فكرة — مفهوم الكوميك" width="1000" height="563"></div>
+          <div class="design-body">
+            <img class="design-avatar" src="design-comic-profile.svg" alt="بروفايل قناة فكرة — مفهوم الكوميك" width="560" height="560">
+            <div>
+              <h3>مفهوم الكوميك</h3>
+              <p>بوب آرت بنقاط هافتون وألوان صارخة وشخصية جني بتضحك. مناسب للمحتوى الترفيهي والترندات.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card">
+          <div class="design-banner"><img src="design-cast-banner.svg" alt="بانر يوتيوب لقناة فكرة — مفهوم فلات فيكتور" width="1200" height="675"></div>
+          <div class="design-body">
+            <img class="design-avatar" src="design-cast-profile.svg" alt="بروفايل قناة فكرة — مفهوم فلات فيكتور" width="640" height="640">
+            <div>
+              <h3>مفهوم فلات فيكتور</h3>
+              <p>شخصية فلات بخطوط نظيفة ودائرة مرجانية، تقرأ واضحة على أي مقاس. مناسب للبراند الهادي والاحترافي.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card">
+          <div class="design-banner"><img src="brand-poster.svg" alt="بوستر البراند الشخصي — أحمد المصري" width="1000" height="667"></div>
+          <div class="design-body">
+            <div>
+              <h3>بوستر براند شخصي</h3>
+              <p>بوستر «أحمد المصري» بخطوط ذهبية وطبقات صور، نفس اللي في هيرو الموقع. مثال على شغل البوسترات.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="note">
+        <p>الهوية الكاملة بتيجي بالبروفايل والبانر وقوالب البوستات والستوري ودليل الاستخدام، من ١٢٠٠٠ جنيه. <a href="https://wa.me/201555695569" target="_blank" rel="noopener">كلّمنا على واتساب</a>.</p>
+      </div>
     </div>
   </section>
 
